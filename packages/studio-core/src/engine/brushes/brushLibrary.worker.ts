@@ -1,0 +1,1 @@
+import{generateDefaultBrushLibrary}from"./defaultLibrary";self.onmessage=()=>{const brushes=generateDefaultBrushLibrary();const transfer:Transferable[]=[];for(const b of brushes)transfer.push(b.shape.rgba.buffer,b.grain.rgba.buffer);self.postMessage(brushes,transfer);};
