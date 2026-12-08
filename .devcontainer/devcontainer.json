@@ -1,0 +1,1 @@
+{"name":"Creator's Board Studio","image":"mcr.microsoft.com/devcontainers/typescript-node:1-22-bookworm","forwardPorts":[5173,8787],"portsAttributes":{"5173":{"label":"Drawing Studio","onAutoForward":"openBrowser"},"8787":{"label":"Studio API"}},"postCreateCommand":"corepack enable && pnpm install"}
